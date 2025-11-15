@@ -17,7 +17,7 @@ header{
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 40px;
+    font-size: 200%;
     font-family:'Times New Roman', Times, serif;
     border-top-left-radius: 6px;
     border-top-right-radius: 6px;
@@ -42,7 +42,7 @@ header{
 }
 
 .score>p{
-    font-size: 19px;
+    font-size: 128%;
     font-weight: bold;
 }
 
